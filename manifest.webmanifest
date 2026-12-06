@@ -1,0 +1,11 @@
+{
+  "name": "AapdaSetu Emergency Kit",
+  "short_name": "AapdaSetu",
+  "description": "Location-aware emergency information and offline guidance",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f7f8fa",
+  "theme_color": "#f7f8fa",
+  "icons": []
+}
